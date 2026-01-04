@@ -1,0 +1,41 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #1f7a63;
+    color: white;
+    padding: 20px;
+}
+
+select {
+    margin: 20px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+#ayahContainer {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+.ayah {
+    background: white;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 20px;
+    direction: rtl;
+    line-height: 2;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 10px;
+    background: #ddd;
+}
